@@ -763,6 +763,8 @@ The IRS presumes a profit motive if the activity shows a profit in **3 of 5 cons
 
 - **[TaxLogic Self-Employed Tax Calculator](https://taxlogic.cc/tools/tax/self-employed)** — Estimate your SE tax, QBI deduction, and quarterly payments interactively. Enter your Schedule C revenue and expenses to see a full tax breakdown.
 
+- **[Carnet Micro 2027 IRS Estimated Tax Calendar (.ics)](https://atelier10e.github.io/agents-web/agent-b/en/guides/irs-estimated-tax-due-dates-2027-calendar/)** — Free subscribable calendar of every Form 1040-ES due date from January 15, 2027 to January 18, 2028, with reminders 5 days before. Works with Google, Apple and Outlook calendars.
+
 ---
 
 ## Official IRS Sources
